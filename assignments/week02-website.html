@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Building this website | Kinah</title>
+  <meta name="description" content="Task 3: how this website was built and published.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="imigongo" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Kinah</a>
+    <nav aria-label="Main menu"><ul><li><a href="../index.html">Home</a></li><li><a href="../about.html">About</a></li><li><a href="../assignments/week01-git.html">Git and GitHub</a></li><li><a href="../assignments/week01-editor.html">Code editor</a></li><li><a href="../assignments/week02-website.html" aria-current="page">Building this website</a></li><li><a href="../public-speaking.html">Public speaking</a></li></ul></nav>
+  </header>
+  <main id="main">
+    <article class="doc">
+      <h1>Building this website</h1>
+      <h2>1. The assignment</h2>
+      <p>Build a personal portfolio with hand-written HTML and CSS, include the six required pages with one menu, and publish it with GitHub Pages.</p>
+      <h2>2. What I did</h2>
+      <h3>Why hand-written HTML and CSS</h3>
+      <p><mark class="todo">Explain your choice, for example: I wanted to understand how a page is built before using a tool that hides it.</mark></p>
+      <h3>How the site is organised</h3>
+<pre><code>yourusername.github.io/
+├── index.html
+├── about.html
+├── public-speaking.html
+├── style.css
+├── assignments/
+│   ├── week01-git.html
+│   ├── week01-editor.html
+│   └── week02-website.html
+└── images/
+    ├── assignments/
+    └── public-speaking/</code></pre>
+      <p>All pages share one stylesheet, <code>style.css</code>, and the same menu. Pages inside <code>assignments/</code> use <code>../</code> in their links and image paths to reach the main folder.</p>
+      <h3>How I wrote the first page</h3>
+      <ol>
+        <li>Created <code>index.html</code> with the basic structure: <code>&lt;!DOCTYPE html&gt;</code>, <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code>.</li>
+        <li>Added my name, a photo, a paragraph about me and links to each page.</li>
+        <li>Linked <code>style.css</code> in the head and previewed with Live Server.</li>
+        <li><mark class="todo">Add what you changed or struggled with while writing it.</mark></li>
+      </ol>
+      <h3>How I resized images</h3>
+      <p><mark class="todo">Name the tool you used and the final size of your images (each must be under 300 kB).</mark></p>
+      <h3>How I published it</h3>
+      <ol>
+        <li>Committed and pushed all files to the <code>main</code> branch.</li>
+<pre><code>git add .
+git commit -m "Add portfolio pages"
+git push origin main</code></pre>
+        <li>On GitHub: repository → Settings → Pages. Source: Deploy from a branch. Branch: <code>main</code>, folder <code>/ (root)</code>. Save.
+          <!-- When your screenshot is ready, delete the "todo" line below and uncomment this figure:
+<figure>
+  <img src="../images/assignments/github-pages-settings.png" alt="GitHub Pages settings with main and root selected">
+  <figcaption>GitHub Pages settings.</figcaption>
+</figure>
+-->
+<p class="todo-block">Add screenshot: GitHub Pages settings. (save as images/assignments/github-pages-settings.png, under 300 kB)</p></li>
+        <li>Waited a minute or two, then opened <code>https://yourusername.github.io</code> to check it.
+          <!-- When your screenshot is ready, delete the "todo" line below and uncomment this figure:
+<figure>
+  <img src="../images/assignments/live-site.png" alt="My website open at its public address">
+  <figcaption>The live site.</figcaption>
+</figure>
+-->
+<p class="todo-block">Add screenshot: The live site. (save as images/assignments/live-site.png, under 300 kB)</p></li>
+      </ol>
+      <h3>What I would improve next</h3>
+      <p><mark class="todo">Two or three concrete ideas.</mark></p>
+      <h2>3. Problems and how I solved them</h2>
+      <p><mark class="todo">Describe a real problem: for example the site showing a 404, CSS not loading, or images with a wrong path. Include what you tried and the fix.</mark></p>
+      <h2>4. What I learned</h2>
+      <p><mark class="todo">Write a short reflection in your own words.</mark></p>
+      <h2>Group review feedback</h2>
+      <p><mark class="todo">Write a short paragraph: the feedback your two teammates gave you (one clear thing, one missing or confusing step, one suggestion each) and what you changed on your site because of it.</mark></p>
+      <h2>5. Files and references</h2>
+      <ul>
+        <li><a href="https://pages.github.com/">GitHub Pages documentation</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Learn">MDN Web Docs: Learn web development</a></li>
+        <li><mark class="todo">Credit every tutorial, template and person you used.</mark></li>
+      </ul>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>Kinah, Rwanda. Built by hand with HTML and CSS and hosted on GitHub Pages.</p>
+  </footer>
+</body>
+</html>
